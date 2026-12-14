@@ -1,0 +1,19 @@
+NOIR OUTLINE - PERSONAL DOWNLOAD CENTER
+
+1. Extract this ZIP into C:\Users\andre\Desktop\for my phone.
+   A new Noir-Outline-Website folder should appear. Keep its contents together.
+2. On the PC, open Noir-Outline-Website\site\index.html to browse offline.
+3. To download from your Redmi using Chrome, double-click Start-Website.bat.
+   Python 3 must already be installed. The launcher does not install software.
+4. Press Enter to accept the suggested local IPv4 address if it matches your Wi-Fi adapter.
+   To check, open Command Prompt and run ipconfig. Find the IPv4 Address under Wireless LAN adapter Wi-Fi.
+   Type that address instead if the suggestion is wrong (e.g. because of a VPN).
+5. If Windows Firewall asks, allow access only on trusted Private networks, not Public networks.
+6. Connect the phone to the same Wi-Fi network and open the exact http:// address printed in the launcher.
+   Leave the launcher open while downloading. Press Ctrl+C to stop it.
+   If the address fails, confirm the Wi-Fi IPv4 address and that your network allows devices to communicate.
+   Do not disable your firewall, use port forwarding, or expose this site publicly.
+
+Files: all four MTZ theme versions, previews, wallpaper, and installation instructions.
+The themes are unofficial, handset compatibility remains untested. Apply System only first.
+For personal use. Confirm original creators' permissions before public redistribution.
